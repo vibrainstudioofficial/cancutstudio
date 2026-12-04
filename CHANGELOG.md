@@ -4,6 +4,20 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.1] — 2026-12-04
+
+### Fitur Baru
+- **In-App Auto-Update & Silent Auto-Install**:
+  - **Windows**: Download installer langsung di dalam CanCut dengan progress bar real-time, auto-save proyek aktif, tutup otomatis, silent install (`/S`), lalu **CanCut versi baru terbuka kembali secara otomatis** tanpa perlu buka browser.
+  - **Android**: Download APK langsung di dalam aplikasi dengan progress bar, lalu langsung memunculkan popup native **Android Package Installer** (`REQUEST_INSTALL_PACKAGES` + `FileProvider`) tanpa keluar ke browser.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.1_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.1_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.1_arm64.apk`)
+
+---
+
 ## [1.1.0] — 2026-12-04
 
 ### Fitur Baru
