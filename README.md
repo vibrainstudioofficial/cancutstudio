@@ -2,7 +2,7 @@
   <img src="./cancut-logo.png" alt="CanCut Studio" width="110" />
 </p>
 
-<h1 align="center">CanCut Studio v1.1.1</h1>
+<h1 align="center">CanCut Studio v1.1.2</h1>
 <p align="center">
   <strong>Ringan, Modern, Cross-Platform Video Editor oleh Vibrain (Windows & Android)</strong><br/>
   Soft Blush Light Mode & Soft Matte Dark Mode — 100% lokal & tanpa watermark.
@@ -10,15 +10,15 @@
 
 ---
 
-## Unduh CanCut Studio v1.1.1
+## Unduh CanCut Studio v1.1.2
 
 Pilih paket sesuai perangkatmu di halaman **[Releases](../../releases/latest)**:
 
 | Platform | Jenis Paket | File | Keterangan |
 | :--- | :--- | :--- | :--- |
-| **Windows (64-bit)** | **Installer** | `CanCut_1.1.1_x64-setup.exe` | Instalasi otomatis + shortcut Start Menu & Desktop |
-| **Windows (64-bit)** | **Portable** | `CanCut_1.1.1_Windows_Portable.zip` | Ekstrak lalu langsung jalankan `CanCut.exe` tanpa install |
-| **Android (ARM64)** | **APK** | `CanCut_1.1.1_arm64.apk` | Untuk tablet & HP Android 8.0+ (ringan ~13 MB) |
+| **Windows (64-bit)** | **Installer** | `CanCut_1.1.2_x64-setup.exe` | Instalasi otomatis + shortcut Start Menu & Desktop |
+| **Windows (64-bit)** | **Portable** | `CanCut_1.1.2_Windows_Portable.zip` | Ekstrak lalu langsung jalankan `CanCut.exe` tanpa install |
+| **Android (ARM64)** | **APK** | `CanCut_1.1.2_arm64.apk` | Untuk tablet & HP Android 8.0+ (ringan ~13 MB) |
 
 ---
 
@@ -33,9 +33,9 @@ Pilih paket sesuai perangkatmu di halaman **[Releases](../../releases/latest)**:
 ---
 
 ## Cara Install
-- **Windows Installer**: Jalankan `CanCut_1.1.1_x64-setup.exe` dan ikuti petunjuk di layar.
-- **Windows Portable**: Ekstrak `CanCut_1.1.1_Windows_Portable.zip` ke satu folder, lalu klik ganda `CanCut.exe` *(pastikan `WebView2Loader.dll` tetap berada di folder yang sama)*.
-- **Android**: Unduh `CanCut_1.1.1_arm64.apk` di perangkat Android, aktifkan *"Izinkan dari sumber ini"* jika diminta, lalu install.
+- **Windows Installer**: Jalankan `CanCut_1.1.2_x64-setup.exe` dan ikuti petunjuk di layar.
+- **Windows Portable**: Ekstrak `CanCut_1.1.2_Windows_Portable.zip` ke satu folder, lalu klik ganda `CanCut.exe` *(pastikan `WebView2Loader.dll` tetap berada di folder yang sama)*.
+- **Android**: Unduh `CanCut_1.1.2_arm64.apk` di perangkat Android, aktifkan *"Izinkan dari sumber ini"* jika diminta, lalu install.
 
 ---
 

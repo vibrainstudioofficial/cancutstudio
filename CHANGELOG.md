@@ -4,6 +4,22 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.2] — 2026-12-04
+
+### Perbaikan & Peningkatan
+- **Format File Proyek Tunggal `.cut`**:
+  - Proyek kini disimpan sebagai 1 file tunggal (`.cut`, contoh `Vlog_Liburan.cut`) agar mudah dicari, dicopy, dan dibuka langsung di Windows Explorer maupun tab **Buka Proyek**.
+  - **Simpan Sebagai (`Ctrl+Shift+S`)** memakai dialog *Save File* `.cut` standar Windows; **Buka Proyek (`Ctrl+O`)** otomatis mengarah ke folder penyimpanan sebenarnya dan memindai semua file `.cut` & folder `.capproj` lama (100% kompatibel mundur).
+- **Upscale Export 1080p & 4K Lebih Tajam (`Lanczos`)**:
+  - Pipeline scaling FFmpeg ditingkatkan ke `flags=lanczos` agar hasil export 720p → 1080p maupun 4K lebih jernih dan detail.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.2_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.2_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.2_arm64.apk`)
+
+---
+
 ## [1.1.1] — 2026-12-04
 
 ### Fitur Baru
