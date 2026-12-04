@@ -4,6 +4,31 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.0] — 2026-12-04
+
+### Fitur Baru
+- **My Template (Template Global Lintas Proyek untuk Video, Audio & Overlay Logo/Watermark/Stiker)**:
+  - Potong/trim klip **Video** atau **Audio** di Timeline, lalu klik **Simpan ke My Template** (di panel Inspector atau klik kanan klip) untuk menyimpannya sebagai file fisik mandiri di folder global CanCut — bisa langsung dipakai di proyek lain tanpa perlu import atau potong ulang.
+  - Mendukung penyimpanan **Overlay Logo, Watermark & Stiker (PNG/JPG/WebP)** lengkap dengan posisi, skala, rotasi, dan opasitas terakhirnya.
+  - Sub-tab **`My Template`** baru di **Library → Media** dengan filter (`Semua`, `Video`, `Audio`, `Overlay/Logo`), pencarian, rename, hapus, drag-and-drop ke Timeline, serta tombol **Buka Folder Template**.
+- **Deteksi Auto-Update Otomatis**:
+  - Aplikasi memeriksa pembaruan otomatis di latar belakang setiap kali dibuka (dilewati diam-diam jika sedang offline).
+  - Notifikasi halus **`Update vX.Y.Z`** di TopBar serta kartu **Pembaruan Aplikasi** & tombol **Cek Update** manual di **Pengaturan → Tentang** dengan link download langsung sesuai OS (Windows / Android).
+
+### Perbaikan & Peningkatan
+- **Perbaikan Lokasi Simpan Proyek (`Ctrl+S`)**: Proyek yang masih berada di folder bawaan kini otomatis disimpan ke **Folder Proyek Default** yang diatur di Settings saat disimpan manual; notifikasi simpan menampilkan path lengkap file, serta tersedia tombol **Buka Folder Proyek** di `Menu ▾` dan di *Settings*.
+- **Zoom Timeline Adaptif hingga 60+ Menit**:
+  - Rentang zoom diperluas hingga `0.2 px/detik` (mampu menampilkan seluruh video berdurasi **60+ menit** dalam 1 layar) dengan slider & tombol `-` / `+` / `Ctrl+Scroll` berskala logaritmik yang halus.
+  - Ditambahkan tombol **Pas Layar (`Shift+Z`)** untuk menyesuaikan seluruh timeline agar pas terlihat penuh di layar dalam 1 klik.
+  - Skala angka ruler adaptif otomatis (`1s` s.d. `15:00`) agar tidak pernah bertumpuk saat zoom-out jauh.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.0_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.0_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.0_arm64.apk`)
+
+---
+
 ## [1.0.0] — 2026-12-04
 
 ### Fitur Utama
