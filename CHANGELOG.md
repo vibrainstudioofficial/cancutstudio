@@ -4,6 +4,24 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.3] — 2026-12-05
+
+### Perbaikan & Peningkatan
+- **Perbaikan Export MP4 untuk Teks & Animasi Auto Caption**:
+  - Export MP4 kini mempertahankan **font family, font weight, background box (`rgba`/`hex`), shadow & efek glow `neon`, serta transform klip teks (scale, rotasi, opasitas)**.
+  - **Highlight kata-per-kata Auto Caption (`active_word_color`)** beserta animasi **`pop`**, **`karaoke`**, **`wordBox`**, **`neon`**, **`typewriter`**, **`fade`**, **`slideUp`**, **`bounce`**, serta animasi In/Out klip teks kini ikut terekam mulus di hasil MP4.
+- **Perbaikan Lokasi & Nama File Save Project (`.cut`)**:
+  - Proyek yang belum tersimpan ke disk kini selalu mengikuti **Folder Proyek Default terbaru di Settings** serta **Nama Proyek terbaru di TopBar** saat tekan `Ctrl+S` / **Simpan Proyek** (tidak lagi nyasar ke folder lama atau terkunci sebagai `Untitled_Project.cut`).
+- **Perbaikan Efek `rgb_glitch` / `rgb_shift` saat Export**:
+  - Menambahkan konversi `format=rgba` sebelum `rgbashift` agar export tidak gagal di build FFmpeg tertentu.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.3_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.3_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.3_arm64.apk`)
+
+---
+
 ## [1.1.2] — 2026-12-04
 
 ### Perbaikan & Peningkatan
