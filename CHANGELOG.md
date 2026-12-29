@@ -4,6 +4,22 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.5] — 2026-12-30
+
+### Fitur Baru & Peningkatan
+- **Text to Voice (Edge Neural TTS — Gratis)**:
+  - Tambahkan voiceover & narasi otomatis langsung dari tab **Teks → Text to Voice** maupun dari **Inspector Klip Teks** (`Buat Suara ke Timeline`).
+  - Mendukung suara neural Indonesia (`Gadis`, `Ardi`), English, Melayu, Arabic, Japanese, dan Korean, lengkap dengan pengatur kecepatan bicara (`0.70x`–`1.50x`) serta tombol **Preview** sebelum dimasukkan ke timeline.
+- **Perbaikan Stabilitas File Besar (>2 GB)**:
+  - Streaming HTTP Range pada `capmedia://` (maksimal 4 MB/chunk, asinkron), streaming waveform 64 KB, dan percepatan filmstrip (`-skip_frame nokey`) untuk mencegah crash OOM saat membuka video >2 GB.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.5_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.5_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.5_arm64.apk`)
+
+---
+
 ## [1.1.4] — 2026-12-29
 
 ### Perbaikan & Peningkatan
