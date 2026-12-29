@@ -4,6 +4,22 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.4] — 2026-12-29
+
+### Perbaikan & Peningkatan
+- **Perbaikan Crash saat Membuka File Media Besar (>2 GB)**:
+  - Membatasi ukuran chunk HTTP Range pada custom protocol `capmedia://` (maksimal 4 MB per respons) agar permintaan range besar tidak mengalokasikan memori berlebih (OOM crash).
+  - Memperbaiki parsing suffix byte-range (`bytes=-N`), menangani offset di luar batas dengan `416 Range Not Satisfiable`, serta menangani `HEAD` dan `OPTIONS` tanpa membaca isi file.
+  - Mengubah handler `capmedia://` menjadi asinkron (`register_asynchronous_uri_scheme_protocol`) agar I/O disk tidak memblokir thread UI.
+  - Mengubah `generate_waveform_peaks` ke mode streaming chunk 64 KB sehingga penggunaan RAM tetap rendah untuk video panjang, serta mempercepat `generate_filmstrip` dengan `-skip_frame nokey` untuk video >30 detik.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.4_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.4_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.4_arm64.apk`)
+
+---
+
 ## [1.1.3] — 2026-12-05
 
 ### Perbaikan & Peningkatan
