@@ -4,6 +4,30 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.8] — 2026-12-31
+
+### Fitur Baru & Perbaikan
+- **Teleprompter (Mode Audio & Video Kamera)**:
+  - Tombol **`Prompter`** di toolbar Timeline (di kanan **`Rekam`**) membuka panel mengambang di atas Preview yang bisa di-drag, lengkap dengan tombol **`Timeline`** (otomatis memuat semua klip teks), **`Edit`**, slider **Kecepatan**, **Ukuran Font**, **Transparansi Latar**, **Mirror**, dan **Countdown 3-2-1**.
+  - **Mode Video + Audio (Kamera):** Mendukung pemilihan webcam saat tersedia lebih dari 1 kamera dengan jaminan **hanya 1 webcam aktif** pada satu waktu, preview mirror terpisah dari file rekaman, pilihan mikrofon, serta streaming chunk ke disk (otomatis konversi `.webm` → `.mp4` via FFmpeg).
+  - **RAM Guard Otomatis:** Mendeteksi RAM perangkat (`GlobalMemoryStatusEx` di Windows min. 4 GB, `/proc/meminfo` di Android min. 8 GB) dan menonaktifkan mode Video secara aman bila RAM tidak mencukupi agar aplikasi tidak crash.
+- **Reduce Noise (Peredam Bising)**:
+  - Mengaktifkan `noiseSuppression`, `echoCancellation`, dan `autoGainControl` otomatis saat merekam Voice-Over maupun kamera.
+  - Menambahkan kontrol **Reduce Noise** (`0%`–`100%`, `highpass=f=80` + `FFmpeg afftdn`) di **Inspector → tab Audio** untuk Export MP4, plus tombol **`Terapkan ke File (Preview & Export)`** untuk membakar salinan 48 kHz WAV bersih (bisa di-`Ctrl+Z`).
+- **Perbaikan Pixabay Stock & API Keys**:
+  - Validasi HTTP status error (`400`/`401`/`403`/`429`) di `search_pixabay_stock` dengan pesan error Bahasa Indonesia yang jelas di dalam panel Stock.
+  - Menambahkan tombol **`+ Import`** pada setiap kartu hasil Pixabay untuk mengunduh langsung ke Media Library.
+  - Memperbaiki tombol **`Simpan`** di Settings agar input kosong tidak menghapus API key diam-diam, serta menambahkan tombol **`Hapus`** terpisah.
+- **Guard Ukuran File Android**:
+  - Menambahkan batas peringatan untuk import WebView >200 MB di Android agar terhindar dari crash `NotReadableError`.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.8_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.8_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.8_arm64.apk`)
+
+---
+
 ## [1.1.7] — 2026-12-30
 
 ### Perbaikan
