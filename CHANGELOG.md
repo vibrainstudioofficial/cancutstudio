@@ -4,6 +4,26 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.6] — 2026-12-30
+
+### Fitur Baru & Perbaikan
+- **Perbaikan Text to Voice Kepotong di Timeline**:
+  - Output Edge Neural TTS ditingkatkan ke **96 kbps MP3**, lalu dikonversi otomatis ke **48 kHz mono PCM WAV** via FFmpeg sehingga durasi akurat per-sampel dan bebas glitch seek di WebView2.
+  - Sinkronisasi audio di `PlayerViewport` diperbaiki (`readyState >= 2`, cek `!seeking`, toleransi drift `0.55s`) agar suku kata tidak terpotong saat buffering singkat.
+- **Kontrol Tone Suara TTS (Pitch Neural + EQ/Echo FFmpeg)**:
+  - Menambahkan 6 preset tone suara di tab **Text → Text to Voice** dan **Inspector Klip Teks**: `Normal`, `Berat / Dalang`, `Lembut / Haru`, `Bisikan Horor`, `Gaib / Hantu`, dan `Arsip / Radio`.
+  - Menambahkan slider manual **Pitch (`-40 Hz` s.d. `+40 Hz`)** dan **Gema / Echo (`0%`–`100%`)** di panel Text to Voice.
+- **Perbaikan Fitur Pisahkan Audio (`FFmpeg program not found`)**:
+  - `resolve_binary()` kini otomatis memindai folder sidecar, `PATH`, WinGet Links/Packages (`Gyan.FFmpeg`), Scoop, Chocolatey, dan folder standar (`C:\ffmpeg\bin`, dll.), disertai pesan error Bahasa Indonesia yang jelas bila FFmpeg belum terpasang.
+- **Scrollbar Horizontal Timeline Lebih Jelas**:
+  - Menambahkan horizontal scrollbar 11px yang selalu terlihat & mudah digeser pada area timeline (terdukung di Dark & Light mode), plus dukungan scroll horizontal otomatis memakai mouse wheel saat tidak ada overflow vertikal atau dengan `Shift+Scroll`.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.6_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.6_Windows_Portable.zip`)
+
+---
+
 ## [1.1.5] — 2026-12-30
 
 ### Fitur Baru & Peningkatan
