@@ -4,17 +4,20 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
-## [1.1.7] — 2026-12-30 *(Hotfix Android)*
+## [1.1.7] — 2026-12-30
 
 ### Perbaikan
 - **Perbaikan Tampilan Full-Frame / Safe Area di Android (15/16/17+)**:
   - Menambahkan `ViewCompat.setOnApplyWindowInsetsListener` di `MainActivity.kt` untuk `WindowInsetsCompat.Type.systemBars() | displayCutout()` sehingga WebView tidak lagi tertutup status bar atas, camera cutout/poni, maupun navigation/gesture bar bawah.
   - Menambahkan `viewport-fit=cover` pada `index.html`.
   - Seluruh tombol atas (Menu, Save, Export) dan bawah (dock/timeline) kini aman diklik di HP maupun tablet Android.
+- **Rilis Terpadu Windows & Android v1.1.7**:
+  - Windows Installer & Portable disamakan ke versi `1.1.7` (memuat seluruh peningkatan `v1.1.6`: TTS 48 kHz WAV + 6 preset tone & Pitch/Gema, auto-detect FFmpeg untuk *Pisahkan Audio*, serta scrollbar horizontal timeline 11px).
 
 ### Paket Distribusi
+- Windows Installer (`CanCut_1.1.7_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.7_Windows_Portable.zip`)
 - Android ARM64 APK (`CanCut_1.1.7_arm64.apk`)
-- *Windows tetap menggunakan rilis v1.1.6 (`CanCut_1.1.6_x64-setup.exe` & `CanCut_1.1.6_Windows_Portable.zip`).*
 
 ---
 
