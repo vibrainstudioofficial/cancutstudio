@@ -4,6 +4,35 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.10] — 2026-12-31
+
+### Fitur Baru
+- **Kamus Fonetik Indo (`45.270+` kata) untuk Text-to-Voice Bahasa Indonesia**:
+  - Digenerate dari **CMUDict** + filter proteksi homograf & kata asli Indonesia (`id_50k`) sehingga kata seperti `air`, `ban`, `cat`, `data`, `area`, `media`, `video`, `kain`, `baik`, dan `hotel` tetap utuh.
+  - Dilengkapi **270+ entri kurasi** (`CanCut → kenkat`, `AI → ei ai`, `update → apdeit`, `download → daunlod`, `preview → priviu`, `dashboard → desybord`, `workflow → werkflou`, dll.) + dukungan **imbuhan tanpa strip** (`diupdate`, `didownload`, `diupload`, `mengupload`, `terdownload`).
+  - Engine `O(tokens)` single-pass tokenizer (`OnceLock<HashMap>`) + preview teks penuh yang dibacakan ke TTS + toggle ON/OFF + **Custom Kamus** (`Kata = ejaan`) yang otomatis tersinkron & tersimpan saat **Preview** / **Tambah ke Timeline**.
+- **UI Visual `Splice / Blend Mode` Ala CapCut**:
+  - Dropdown lama di *Inspector → Video* diganti **12 kartu thumbnail preview live** (*Normal, Darken, Lighten, Filter/Screen, Overlay, Hard, Soft, Multiply, Dodge, Burn, Diff, Excl*) lengkap dengan slider **Intensitas / Opasitas (`0–100%`)** di bawahnya.
+- **Tombol `Overlay` Ala CapCut (Mobile & Desktop)**:
+  - Tombol **`Overlay`** langsung di dock bawah Mobile (`Add · Edit · Audio · Text · Overlay · Effects · AI`), tombol **`Overlay`** di toolbar Timeline Desktop (aman di Android via WebView picker + guard >200 MB), klik kanan **`Pindah ke Layer Overlay / Utama`**, dan label **`Overlay`** yang selalu terlihat di layar sentuh.
+- **Fitur `Hapus Media` (Media Library)**:
+  - Tombol **`Trash`** pada setiap kartu media di *Media → Lokal* dengan konfirmasi bila masih dipakai di Timeline, proteksi layer **Locked**, file asli tetap aman di komputer, dan 1× `Ctrl+Z` mengembalikan media beserta klipnya.
+
+### Perbaikan Bug
+- **Edge TTS Anti-Gagal**: Auto-split per kalimat (maks ~280 karakter/potongan) yang digabung mulus lewat FFmpeg `concat`, auto-retry **3×** (`450ms → 1100ms`) + fallback bitrate `96k → 48k`, serta sanitasi & escape SSML penuh (tanda kutip, curly quotes, em-dash, zero-width char, BOM, karakter kontrol).
+- **Sinkronisasi `Custom Kamus` TTS**: Perubahan di *Custom Kamus* otomatis disimpan saat klik **Preview** atau **Tambah ke Timeline**.
+- **Tombol `Overlay` Kartu Media & Android**: Otomatis membuat track `Overlay` bila sempat dihapus & memakai WebView picker aman di Android.
+- **Preview VoiceFX**: Audio preview 6 detik otomatis berhenti saat berpindah klip.
+- **Auto-flush Draft Auto Caption**: Event `cancut:flush-drafts` menyimpan ketikan `< 280 ms` terakhir sebelum `Ctrl+S` / `Save As` / `Export`.
+- **Pembersihan Compiler Warning**: Workspace Rust kini **0 warning**.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.10_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.10_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.10_arm64.apk`)
+
+---
+
 ## [1.1.9] — 2026-12-31
 
 ### Fitur Baru
