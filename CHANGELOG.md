@@ -4,6 +4,27 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.9] — 2026-12-31
+
+### Fitur Baru
+- **Clean (RNNoise) & 15 Efek Voice Changer DSP (Pure-Rust / Adaptasi VoiceRust)**:
+  - Crate baru `cap-audio-fx` menggunakan `nnnoiseless` (RNNoise 48 kHz) + 14 efek DSP (*Clean, Natural, Bass/Berat, Monster/Gaib, Whisper/Bisik, Cave/Gua, Echo/Gema, Radio Tua, Robot, Cyborg, Alien, Helium, Chipmunk, Underwater, Distortion*), 100% lokal tanpa upload internet (dan tanpa butuh FFmpeg untuk file WAV 48 kHz).
+  - Terkunci otomatis pada klip Video (dilengkapi tombol 1-klik **Pisahkan Audio ke Layer Audio** agar file video asli tetap aman) dan aktif hanya pada layer Audio terpisah.
+  - Dilengkapi 4 slider parameter dinamis per preset, **Preview (6 dtk)**, dan **Terapkan ke Klip** (`Ctrl+Z` untuk batal).
+  - Kartu *Reduce Noise Klasik (FFmpeg)* tetap tersedia sebagai opsi tambahan.
+
+### Perbaikan Bug
+- **Perbaikan `Pisahkan Audio` (Audio Video Masih Bunyi)**: Klip video asli kini otomatis dibisukan (`audio.muted = true`) baik di **Preview** maupun **Export**, posisi potong (`source_in_ticks`, `duration_ticks`), `speed`, `volume`, dan `fade` ikut sinkron dengan klip video, dan ikon **Mute** merah dipindah ke sebelah kiri nama file di Timeline agar selalu terlihat di klip panjang.
+- **Perbaikan Kursor Lompat di Editor Auto Caption & Teks**: Menambahkan komponen `DraftTextField` (local draft state + debounce 280 ms + auto-flush saat `blur`/`Enter`/ganti klip) di **Inline Auto Caption Editor** dan **Inspector → Tab Teks**.
+- **Sinkronisasi Kata Karaoke Auto Caption (`text.words`)**: `cap-doc::UpdateTextData` kini otomatis memperbarui array `words` saat teks diedit — mempertahankan timestamp asli Whisper bila jumlah kata sama, atau mendistribusikan ulang secara proporsional bila jumlah kata berubah — sehingga **Preview Canvas & Export MP4** selalu sinkron.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.9_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.9_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.9_arm64.apk`)
+
+---
+
 ## [1.1.8] — 2026-12-31
 
 ### Fitur Baru & Perbaikan
