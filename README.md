@@ -10,6 +10,18 @@
   🌐 <a href="https://cancut.vibrain.id">cancut.vibrain.id</a> · 📋 <a href="./CHANGELOG.md">Changelog</a> · 📦 <a href="../../releases/latest">Download v1.1.10</a>
 </p>
 
+
+> [!NOTE]
+> **Catatan nama dan independensi proyek**
+>
+> Saat ini terdapat dua proyek perangkat lunak berbeda yang menggunakan nama **CanCut**:
+> - **CanCut Studio** — dikembangkan dan diterbitkan oleh **Vibrain**, melalui repository ini: [vibrainstudioofficial/cancutstudio](https://github.com/vibrainstudioofficial/cancutstudio).
+> - **CanCut** — proyek terpisah yang dikembangkan oleh **thumanggors** dan mencantumkan **© 2026 Vexana Digital** pada repository resminya: [thumanggors/cancut](https://github.com/thumanggors/cancut).
+>
+> **CanCut Studio by Vibrain bukan bagian dari, tidak dikembangkan bersama, tidak berafiliasi, dan tidak mewakili proyek CanCut milik thumanggors / Vexana Digital.** Keduanya merupakan proyek independen dengan pengembang, repository, implementasi, dan arah pengembangan masing-masing.
+>
+> Kesamaan nama bukan berarti kedua proyek memiliki hubungan atau kepemilikan yang sama. Untuk menghindari kekeliruan, pastikan Anda mengunduh CanCut Studio melalui [cancut.vibrain.id](https://cancut.vibrain.id) atau halaman [GitHub Releases resmi Vibrain](https://github.com/vibrainstudioofficial/cancutstudio/releases/latest).
+
 ---
 
 ## Unduh CanCut Studio v1.1.10
