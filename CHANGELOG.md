@@ -4,6 +4,25 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.11] — 2026-12-31
+
+### Fitur Baru
+- **55 Thumbnail Ilustrasi Sinematik WebP (`418,6 KB`)**:
+  - **35 Effects**: Pratinjau visual langsung untuk kabut, hujan, petir, salju, bara api, *old film*, *vintage projector*, VHS, *scanline*, *RGB glitch*, *neon edges*, *halftone*, *pixelate*, *ripple*, *sinewave*, sampai *mirror split*.
+  - **16 Transitions**: Pratinjau transisi *Scene A* (danau pegunungan senja) → *Scene B* (cityscape neon malam di tepi air) sesuai pola tiap transisi.
+  - **Fallback 20 Filters & 12 Splice / Blend Mode**: Tab **Filters** memakai ilustrasi `base_filter.webp` saat project belum punya media (tetap memakai frame video/gambar user jika ada). Kartu **Splice / Blend Mode** memakai `splice_base.webp` + `splice_overlay.webp` dengan `mix-blend-mode` live.
+- **Animasi Hover Live 60fps (`0 KB` Tambahan)**:
+  - Hover kartu **Transitions** memutar animasi *Scene A → Scene B* loop `1.35s` (`crossfade`, `fade_black`, `fade_white`, `slide_*`, `wipe_left`, `flare_wipe`, `circle_open`, `comic_cut`, `cross_zoom`, `zoom_blur`, `glitch_cut`, `mosaic_wipe`, `lens_distort`, `brush_cut`).
+  - Hover kartu **Effects** memutar preview gerak GPU CSS untuk hujan, salju, bara api, kabut mengalir, kilat/flash, VHS/scanline, *camera shake*, *RGB glitch*, *old film flicker*, gelombang, *blur*, *vignette*, dan *neon glow*.
+  - Hemat sumber daya (`loading="lazy"`, diam saat tidak di-hover), fallback ikon otomatis, & menghormati `prefers-reduced-motion`.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.11_x64-setup.exe`)
+- Windows Portable (`CanCut_1.1.11_Windows_Portable.zip`)
+- Android ARM64 APK (`CanCut_1.1.11_arm64.apk`)
+
+---
+
 ## [1.1.10] — 2026-12-31
 
 ### Fitur Baru
