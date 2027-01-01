@@ -4,28 +4,6 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
-## [1.1.12] — 2027-01-01
-
-### Fitur Baru
-- **6 Bahasa Antarmuka Offline (Paritas 100% — 493 Key)**:
-  - Mendukung **Bahasa Indonesia (`ID`)**, **English (`EN`)**, **Español (`ES`)**, **Français (`FR`)**, **Basa Jawa (`JV`)**, dan **Basa Sunda (`SU`)**.
-  - Otomatis mengikuti bahasa sistem saat pertama dibuka (`navigator.language`, default `English` untuk locale internasional).
-  - Dropdown switcher di **TopBar Desktop**, header **Mobile**, dan grid **3×2** di *Settings → Tampilan & Umum*.
-  - Reversible `WeakMap` translator — tidak menyentuh nama file, isi subtitle, maupun teks proyek pengguna.
-
-### Perbaikan Bug
-- **Video Playback Anti-Blink Saat Mengedit**:
-  - Guard `vEl.readyState >= 1 && !vEl.seeking` dengan toleransi playback `0.6s` (scrubbing tetap `0.04s`) mencegah seek-storm decoder.
-  - Memindahkan `project` ke `projectRef` sehingga edit klip/slider/teks tidak me-restart loop `requestAnimationFrame`.
-  - Menambahkan cache frame video terakhir (`lastVideoFrameMap`) di compositor untuk menahan frame valid terakhir saat *seek*/*buffering*.
-
-### Paket Distribusi
-- Windows Installer (`CanCut_1.1.12_x64-setup.exe` — `5.79 MB`)
-- Windows Portable (`CanCut_1.1.12_Windows_Portable.zip` — `7.67 MB`)
-- Android ARM64 APK (`CanCut_1.1.12_arm64.apk` — `16.55 MB`)
-
----
-
 ## [1.1.11] — 2026-12-31
 
 ### Fitur Baru
