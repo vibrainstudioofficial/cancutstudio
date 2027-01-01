@@ -2,12 +2,12 @@
   <img src="./cancut-logo.png" alt="CanCut Studio" width="110" />
 </p>
 
-<h1 align="center">CanCut Studio v1.1.11</h1>
+<h1 align="center">CanCut Studio v1.1.12</h1>
 
 <p align="center">
   <strong>Ringan, Modern, Cross-Platform Video Editor oleh Vibrain (Windows &amp; Android)</strong><br/>
   Soft Blush Light Mode &amp; Soft Matte Dark Mode — 100% lokal &amp; tanpa watermark.<br/>
-  🌐 <a href="https://cancut.vibrain.id">cancut.vibrain.id</a> · 📋 <a href="./CHANGELOG.md">Changelog</a> · 📦 <a href="../../releases/latest">Download v1.1.11</a>
+  🌐 <a href="https://cancut.vibrain.id">cancut.vibrain.id</a> · 📋 <a href="./CHANGELOG.md">Changelog</a> · 📦 <a href="../../releases/latest">Download v1.1.12</a>
 </p>
 
 
@@ -24,19 +24,21 @@
 
 ---
 
-## Unduh CanCut Studio v1.1.11
+## Unduh CanCut Studio v1.1.12
 
 Pilih paket sesuai perangkatmu di halaman **[Releases](../../releases/latest)**:
 
 | Platform | Jenis Paket | File | Ukuran | Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows (64-bit)** | **Installer** | `CanCut_1.1.11_x64-setup.exe` | 5,76 MB | Instalasi otomatis + shortcut Start Menu &amp; Desktop |
-| **Windows (64-bit)** | **Portable** | `CanCut_1.1.11_Windows_Portable.zip` | 7,64 MB | Ekstrak lalu langsung jalankan `CanCut.exe` tanpa install |
-| **Android (ARM64)** | **APK** | `CanCut_1.1.11_arm64.apk` | 16,5 MB | Untuk tablet &amp; HP Android 8.0+ (safe area, Overlay &amp; Teleprompter) |
+| **Windows (64-bit)** | **Installer** | `CanCut_1.1.12_x64-setup.exe` | 5,79 MB | Instalasi otomatis + shortcut Start Menu &amp; Desktop |
+| **Windows (64-bit)** | **Portable** | `CanCut_1.1.12_Windows_Portable.zip` | 7,67 MB | Ekstrak lalu langsung jalankan `CanCut.exe` tanpa install |
+| **Android (ARM64)** | **APK** | `CanCut_1.1.12_arm64.apk` | 16,55 MB | Untuk tablet &amp; HP Android 8.0+ (safe area, Overlay &amp; Teleprompter) |
 
 ---
 
 ## Fitur Utama
+- **6 Bahasa Offline (Paritas 100% — 493 Key)**: **Bahasa Indonesia (`ID`)**, **English (`EN`)**, **Español (`ES`)**, **Français (`FR`)**, **Basa Jawa (`JV`)**, dan **Basa Sunda (`SU`)** + auto-detect sistem &amp; switcher instan.
+- **Perbaikan Video *Blink* Saat Playback**: Guard seek-storm `<video>`, `projectRef` loop stabil, dan cache frame terakhir (`lastVideoFrameMap`).
 - **55 Thumbnail Ilustrasi Sinematik WebP &amp; Animasi Hover Live 60fps**: Pratinjau visual baru untuk **35 Effects**, **16 Transitions** (*Scene A → Scene B* loop `1.35s` saat hover), fallback **20 Filters**, dan **12 Splice / Blend Mode** (total cuma `418,6 KB`, `loading="lazy"`, `prefers-reduced-motion`).
 - **Text-to-Voice + Kamus Fonetik Indo (`45.270+` kata)**: Edge Neural TTS dengan auto-split kalimat (~280 karakter), auto-retry 3×, sanitasi SSML penuh, kamus fonetik Indo–Inggris (`CMUDict` difilter kata Indonesia + 270+ entri kurasi + imbuhan tanpa strip), preview teks penuh, &amp; **Custom Kamus** tersinkron otomatis.
 - **UI Visual `Splice / Blend Mode` Ala CapCut**: 12 kartu thumbnail live (*Normal, Darken, Lighten, Filter/Screen, Overlay, Hard, Soft, Multiply, Dodge, Burn, Diff, Excl*) + slider **Intensitas / Opasitas**.
@@ -49,9 +51,9 @@ Pilih paket sesuai perangkatmu di halaman **[Releases](../../releases/latest)**:
 ---
 
 ## Cara Install
-- **Windows Installer**: Jalankan `CanCut_1.1.11_x64-setup.exe` dan ikuti petunjuk di layar.
-- **Windows Portable**: Ekstrak `CanCut_1.1.11_Windows_Portable.zip` ke satu folder, lalu klik ganda `CanCut.exe` *(pastikan `WebView2Loader.dll` tetap berada di folder yang sama)*.
-- **Android**: Unduh `CanCut_1.1.11_arm64.apk` di perangkat Android, aktifkan *"Izinkan dari sumber ini"* jika diminta, lalu install.
+- **Windows Installer**: Jalankan `CanCut_1.1.12_x64-setup.exe` dan ikuti petunjuk di layar.
+- **Windows Portable**: Ekstrak `CanCut_1.1.12_Windows_Portable.zip` ke satu folder, lalu klik ganda `CanCut.exe` *(pastikan `WebView2Loader.dll` tetap berada di folder yang sama)*.
+- **Android**: Unduh `CanCut_1.1.12_arm64.apk` di perangkat Android, aktifkan *"Izinkan dari sumber ini"* jika diminta, lalu install.
 
 > Lihat riwayat perubahan lengkap di [CHANGELOG.md](./CHANGELOG.md).
 
