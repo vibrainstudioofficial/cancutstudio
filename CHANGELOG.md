@@ -4,6 +4,33 @@ Semua perubahan penting pada **CanCut Studio** (dikembangkan oleh **Vibrain**) d
 
 ---
 
+## [1.1.12] — 2027-01-01
+
+### Fitur Baru & Perbaikan
+- **Export Hardware Android `Media3 / MediaCodec` (Tahap 1 & 2)**:
+  - Pipeline export native baru berbasis Jetpack `Media3 Transformer 1.6.1` di Android (`CanCutMedia3Exporter.kt`) yang memanfaatkan VPU hardware (mis. Snapdragon 7s Gen 4 / Redmi Pad 2 Pro) agar export jauh lebih cepat dan dingin.
+  - **Tahap 1:** Multi-klip video/gambar berurutan, trim, resize/fit, rotate/flip, mixing track Audio terpisah dengan `GainAudioProcessor`, dan encoding hardware H.264/AAC dengan bitrate eksplisit.
+  - **Tahap 2:** Render **teks & subtitle via GPU `BitmapOverlay` + `OverlayEffect`** dengan cache frame statis.
+  - Otomatis fallback ke FFmpeg apabila proyek memakai overlay PIP, efek atmosfer prosedural `.mov`, blend mode, chroma key, mask, perubahan kecepatan, atau bila terjadi error codec perangkat.
+- **Perbaikan Total Text-to-Voice (Edge TTS)**:
+  - Mengganti `msedge-tts` dengan klien WebSocket pure-Rust baru (`cap-ai/src/edge_tts.rs`) yang memprioritaskan **IPv4** (mengatasi koneksi IPv6 putus `WinError 64`), mengirim `Cookie: muid=...` + timestamp UTC format JS, koreksi *clock skew* otomatis pada HTTP `403`, chunking `750` karakter, idle read timeout `20s`, serta memangkas ukuran binary ~`800 KB` (melepas `msedge-tts`, `ureq`, `reqwest 0.13`, `aws-lc-sys`).
+- **Audio Meter Stereo Real-Time (L/R dBFS)**:
+  - Bar VU meter vertikal di samping preview player (`-60 dB` s/d `0 dB`, gradasi hijau → kuning → merah, *peak hold*, indikator *clip* merah klik-untuk-reset) untuk Windows & Android.
+- **6 Bahasa UI Offline (100% Paritas)**:
+  - Indonesia (`ID`), English (`EN`), Español (`ES`), Français (`FR`), Jawa (`JV`), & Sunda (`SU`) dengan deteksi otomatis bahasa sistem + switcher di TopBar, Mobile Header, & Settings.
+- **Anti-Blink Playback & Perbaikan Audit**:
+  - Guard seek video (`readyState >= 1 && !seeking`), toleransi drift playback `0.6s`, dan cache frame terakhir (`lastVideoFrameMap`) agar preview tidak berkedip saat diedit/diputar.
+  - **Fade-in / fade-out audio** pada track utama (`Main`) kini ikut di-export, plus bitrate eksplisit (`-b:v`, `-maxrate`, `-bufsize`) untuk seluruh encoder hardware FFmpeg.
+  - Pencegahan *cache poisoning* pada TTS (`len() > 256` + cek fallback `.mp3`) & built-in SFX (`len() > 44`).
+  - `ai_generate_tts` mencari/membuat track `TrackKind::Audio` otomatis (tidak hardcode `"track_audio"`), `ai_preview_tts` mengompres WAV `> 2 MB` ke MP3 `64k`, dan `SKIP_TAGS` SVG di `domTranslator.ts` memakai `tagName.toUpperCase()`.
+
+### Paket Distribusi
+- Windows Installer (`CanCut_1.1.12_x64-setup.exe` — 5.59 MB)
+- Windows Portable (`CanCut_1.1.12_Windows_Portable.zip` — 7.43 MB)
+- Android ARM64 APK (`CanCut_1.1.12_arm64.apk` — 16.29 MB)
+
+---
+
 ## [1.1.11] — 2026-12-31
 
 ### Fitur Baru
